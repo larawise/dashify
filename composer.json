@@ -1,0 +1,54 @@
+{
+    "name"                  : "larawise/dashify",
+    "type"                  : "package",
+    "description"           : "Dashify – ",
+    "keywords"              : [],
+    "license"               : "MIT",
+    "homepage"              : "https://larawise.com/",
+
+    "authors"               : [{
+        "name"            : "Selçuk Çukur",
+        "email"           : "hk@selcukcukur.com.tr",
+        "homepage"        : "https://selcukcukur.com.tr"
+    }],
+
+    "support"               : {
+        "source"          : "https://github.com/larawise/dashify",
+        "issues"          : "https://github.com/larawise/dashify/issues",
+        "docs"            : "https://docs.larawise.com"
+    },
+
+    "require"               : {
+        "php"                               : "^8.2|^8.3|^8.4",
+        "larawise/larawise"                 : "dev-main",
+        "larawise/packagify"                : "dev-main"
+    },
+
+    "autoload"              : {
+        "psr-4"     : {
+            "Larawise\\Dashify\\"           : "./src"
+        }
+    },
+    "autoload-dev"          : {
+        "psr-4"     : {
+            "Larawise\\Tests\\"             : "./tests"
+        }
+    },
+
+    "extra"                 : {
+        "laravel"   : {
+            "providers"     : ["Larawise\\Dashify\\DashifyProvider"],
+            "aliases"       : { "Dashify": "Larawise\\Dashify\\Facades\\Dashify" }
+        }
+    },
+
+    "config"                : {
+        "optimize-autoloader"   : true,
+        "preferred-install"     : "dist",
+        "sort-packages"         : true,
+        "allow-plugins"         : {}
+    },
+
+    "minimum-stability"     : "dev",
+    "prefer-stable"         : true
+}
